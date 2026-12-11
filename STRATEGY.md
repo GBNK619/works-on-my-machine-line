@@ -18,3 +18,7 @@ it lands in one read.
 At 171 of 200 characters the line uses most of the budget on named detail
 rather than filler, and it stays a single sentence so it reads as one excuse
 spoken in one breath.
+
+## Validation
+
+Ran main.ts twice from a foreign working directory; output byte-identical, 171 characters, one line, within the 1-200 gate.
